@@ -1,0 +1,1 @@
+export{t as default,n as resultTitle}from"./result-2B_ppKgQ.js";
