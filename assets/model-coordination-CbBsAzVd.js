@@ -1,0 +1,1 @@
+export{t as default}from"./model-coordination-Dex3EWxG.js";

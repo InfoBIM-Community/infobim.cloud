@@ -1,1 +1,0 @@
-export{t as default}from"./model-coordination--4UvBw9S.js";
