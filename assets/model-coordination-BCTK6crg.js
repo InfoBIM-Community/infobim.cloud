@@ -1,0 +1,1 @@
+export{t as default}from"./model-coordination-D53-3f3M.js";
