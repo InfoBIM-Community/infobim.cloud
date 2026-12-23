@@ -1,1 +1,0 @@
-export{t as default}from"./model-coordination-B-U5JLTD.js";
