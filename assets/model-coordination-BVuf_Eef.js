@@ -1,1 +1,0 @@
-export{t as default}from"./model-coordination-CiChihs0.js";
