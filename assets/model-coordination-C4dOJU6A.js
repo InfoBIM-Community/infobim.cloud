@@ -1,0 +1,1 @@
+export{t as default}from"./model-coordination-lVCMc9WK.js";
