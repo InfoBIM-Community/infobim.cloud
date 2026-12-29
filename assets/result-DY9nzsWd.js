@@ -1,1 +1,0 @@
-export{t as default,n as resultTitle}from"./result-Ba7A3Nik.js";

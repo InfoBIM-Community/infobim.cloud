@@ -1,0 +1,1 @@
+export{t as default,n as resultTitle}from"./result-Bo9GcsPT.js";
