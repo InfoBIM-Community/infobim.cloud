@@ -1,1 +1,0 @@
-export{t as default}from"./model-coordination-C0_l_vCy.js";
