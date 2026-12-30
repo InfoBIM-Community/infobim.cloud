@@ -1,1 +1,0 @@
-export{t as default,n as resultTitle}from"./result-BgnDpi9N.js";
